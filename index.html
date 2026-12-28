@@ -1,0 +1,98 @@
+<!doctype html>
+<!--
+  Saeed Shadkam — AI services help center, built with TensorPass AI Connect.
+  One script tag from jsDelivr defines <aiconnect-chat>; the chat reads this site's
+  FAQ/services/projects through the local MCP server (server.mjs, /api/mcp) and answers
+  on the visitor's own AI account via AI Wallet.
+  Pattern follows TensorPass examples/web-components (Apache-2.0, github.com/tensorpass/aiconnect).
+
+  SITE KEY: replace data-site-key below with a real TensorPass site key (tpk_...) before
+  deploying. Get one at https://plan.tensorpass.app/sites or:
+    npx @tensorpass/aiconnect site-key <your-domain>
+  The key enables free answers for visitors without AI Wallet. Do not invent a key.
+-->
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>سعید شادکام — مهندس هوش مصنوعی | Saeed Shadkam — AI Engineer</title>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+      data-site-key="tpk_REPLACE_WITH_YOUR_SITE_KEY"
+      defer></script>
+    <style>
+      body { margin: 0; font-family: system-ui, Tahoma, sans-serif; background: #0f1115; color: #e8eaf0; }
+      main { max-width: 820px; margin: 0 auto; padding: 36px 20px 80px; display: grid; gap: 22px; }
+      h1 { margin: 0; font-size: clamp(28px, 4vw, 40px); }
+      h2 { margin: 0 0 8px; font-size: 20px; }
+      p { margin: 0; line-height: 1.7; color: #b9becd; }
+      .en { direction: ltr; text-align: left; }
+      .card { border: 1px solid #262b38; border-radius: 14px; padding: 18px; background: #151923; }
+      ul { margin: 8px 0 0; padding-inline-start: 20px; line-height: 1.9; color: #cfd4e2; }
+      a { color: #7cc4ff; }
+      .toggle { justify-self: start; background: #1c2230; color: #e8eaf0; border: 1px solid #333b50;
+        border-radius: 999px; padding: 8px 16px; cursor: pointer; font: inherit; }
+      aiconnect-chat { --aic-inline-height: 620px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <button class="toggle" id="langToggle" type="button">English</button>
+
+      <header>
+        <h1 data-fa="سعید شادکام — مهندس هوش مصنوعی" data-en="Saeed Shadkam — AI Engineer">سعید شادکام — مهندس هوش مصنوعی</h1>
+        <p data-fa="تهران، دورکاری · فریلنس هوش مصنوعی از مارس ۲۰۲۶ · Python · PyTorch · NLP · FastAPI"
+           data-en="Tehran, remote · Freelance AI since March 2026 · Python · PyTorch · NLP · FastAPI">
+          تهران، دورکاری · فریلنس هوش مصنوعی از مارس ۲۰۲۶ · Python · PyTorch · NLP · FastAPI
+        </p>
+      </header>
+
+      <section class="card">
+        <h2 data-fa="خدمات" data-en="Services">خدمات</h2>
+        <ul>
+          <li data-fa="چت‌بات، RAG و ایجنت‌های LLM" data-en="Chatbots, RAG and LLM agents">چت‌بات، RAG و ایجنت‌های LLM</li>
+          <li data-fa="پردازش زبان طبیعی و متن فارسی (از جمله تبدیل متن به گفتار)" data-en="NLP and Persian text processing (including text-to-speech)">پردازش زبان طبیعی و متن فارسی (از جمله تبدیل متن به گفتار)</li>
+          <li data-fa="مدل‌های یادگیری ماشین با PyTorch و scikit-learn" data-en="Machine learning models with PyTorch and scikit-learn">مدل‌های یادگیری ماشین با PyTorch و scikit-learn</li>
+          <li data-fa="بک‌اند FastAPI و API هوش مصنوعی با Docker" data-en="FastAPI backends and AI APIs with Docker">بک‌اند FastAPI و API هوش مصنوعی با Docker</li>
+          <li data-fa="اتوماسیون پایتون و تحلیل داده" data-en="Python automation and data analysis">اتوماسیون پایتون و تحلیل داده</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2 data-fa="پروژه شاخص" data-en="Featured project">پروژه شاخص</h2>
+        <p data-fa="پایپ‌لاین تبدیل متن به گفتار فارسی با رفع ابهام هم‌نگاره: طبقه‌بند BERT فاین‌تیون‌شده، اعراب‌گذاری حساس به بافت و Chatterbox TTS فاین‌تیون‌شده، با Docker روی CPU/GPU و تست خودکار."
+           data-en="Persian homograph-aware text-to-speech pipeline: fine-tuned BERT homograph classifier, context-aware diacritic insertion and fine-tuned Chatterbox TTS, Docker CPU/GPU with automated tests.">
+          پایپ‌لاین تبدیل متن به گفتار فارسی با رفع ابهام هم‌نگاره: طبقه‌بند BERT فاین‌تیون‌شده، اعراب‌گذاری حساس به بافت و Chatterbox TTS فاین‌تیون‌شده، با Docker روی CPU/GPU و تست خودکار.
+        </p>
+        <p><a href="https://github.com/karlsefny1">github.com/karlsefny1</a></p>
+      </section>
+
+      <p data-fa="از دستیار بپرسید — پاسخ‌ها از داده واقعی این سایت (خدمات، پروژه‌ها، پرسش‌های متداول) از طریق سرور MCP خوانده می‌شوند و با حساب هوش مصنوعی خودتان پاسخ داده می‌شوند."
+         data-en="Ask the assistant — answers are grounded in this site's real data (services, projects, FAQ) read through an MCP server, and run on your own AI account.">
+        از دستیار بپرسید — پاسخ‌ها از داده واقعی این سایت (خدمات، پروژه‌ها، پرسش‌های متداول) از طریق سرور MCP خوانده می‌شوند و با حساب هوش مصنوعی خودتان پاسخ داده می‌شوند.
+      </p>
+
+      <aiconnect-chat
+        variant="inline"
+        mcp="/api/mcp"
+        heading="دستیار سعید شادکام · Saeed's assistant"
+        credit
+        system="You are the help-center assistant for Saeed Shadkam, an AI engineer in Tehran working remotely (freelance AI since March 2026; Python, PyTorch, NLP, FastAPI). Before answering any question about Saeed, his services, projects, skills, location or how to start a project, call search_faq (and get_services / get_projects / get_profile when relevant) and answer only from what the tools return. If the tools do not cover it, say so plainly instead of guessing. Never invent clients, rates, timelines or experience. Answer in the visitor's language: Persian if they write Persian, English if they write English."
+        suggestions='["سعید چه خدماتی ارائه می‌دهد؟", "پروژه تبدیل متن به گفتار فارسی چیست؟", "What services does Saeed offer?", "How do I start a project?"]'
+        tool-labels='{"search_faq": "جستجو در پرسش‌های متداول · Searching FAQ", "get_services": "خواندن خدمات · Reading services", "get_projects": "خواندن پروژه‌ها · Reading projects", "get_profile": "خواندن پروفایل · Reading profile"}'></aiconnect-chat>
+    </main>
+
+    <script>
+      // Simple FA/EN toggle: flips direction and swaps [data-fa]/[data-en] text.
+      const toggle = document.getElementById('langToggle');
+      let lang = 'fa';
+      toggle.addEventListener('click', () => {
+        lang = lang === 'fa' ? 'en' : 'fa';
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+        document.querySelectorAll('[data-fa]').forEach((el) => { el.textContent = el.dataset[lang]; });
+        toggle.textContent = lang === 'fa' ? 'English' : 'فارسی';
+      });
+    </script>
+  </body>
+</html>
